@@ -52,6 +52,8 @@ function calculate(){
     const resultText = document.getElementById("result");
     const resultImage = document.getElementById("img-result")
 
+    if (!birthDate.value) return;
+
     let birthDateSplitted = birthDate.value.replaceAll("-", "").split("")
     let result = 0;
     
@@ -59,7 +61,7 @@ function calculate(){
         result += Number(birthDateSplitted[i])
     }
 
-    if(result > 22){
+    if(result >= 22){
         result = Number(String(result).split('').reduce((a, b) => Number(a) + Number(b), 0))
     }
 
