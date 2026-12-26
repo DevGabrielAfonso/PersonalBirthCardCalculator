@@ -28,7 +28,7 @@ const arcaneImg = [
     "img/02_High_Priestess.jpg",
     "img/03_Empress.jpg",
     "img/04_Emperor.jpg",
-    "img/05_Hiero.jpg",
+    "img/05_Hierophant.jpg",
     "img/06_Lovers.jpg",
     "img/07_Chariot.jpg",
     "img/08_Strength.jpg",
